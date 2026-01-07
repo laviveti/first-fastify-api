@@ -14,7 +14,9 @@
 
     "baseUrl": "./src",
     "paths": {
-      "#settings/*": ["./settings/*"]
+      "#settings/*": ["./settings/*"],
+      "#functions/*": ["./functions/*"],
+      "#database/*": ["./database/index.js"],
     }
   },
   "include": ["src"],
